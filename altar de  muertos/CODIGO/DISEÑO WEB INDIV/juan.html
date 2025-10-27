@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <title>Altar para Juan Gabriel</title>
+
+    <style>
+        body {
+            font-family: 'Montserrat', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f2e3d5;
+            color: #333;
+            text-align: center;
+            background-image: url('https://via.placeholder.com/1500x1000/8B4513/f2e3d5?text=Fondo+Madera'); 
+            background-size: cover;
+            background-attachment: fixed;
+            background-repeat: no-repeat;
+        }
+
+        .altar-container {
+            max-width: 1000px;
+            margin: 30px auto;
+            padding: 20px;
+            background-color: rgba(255, 255, 255, 0.9);
+            border-radius: 15px;
+            box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+            border: 3px solid #D35400;
+        }
+
+        h1 {
+            font-family: 'arial', cursive;
+            font-size: 3em;
+            color: #9e6a6a;
+            text-shadow: 2px 2px 3px rgba(255, 0, 0, 0.3);
+            margin-bottom: 20px;
+        }
+
+        h2 {
+            color: #995223;
+            font-size: 1.5em;
+            margin-top: 25px;
+            margin-bottom: 10px;
+        }
+
+        p {
+            margin-bottom: 1em;
+        }
+
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 25px;
+        }
+
+        .gallery-item {
+            width: 150px;
+            border: 2px solid #D35400;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            background-color: white;
+            padding-bottom: 5px;
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .gallery-item p {
+            font-size: 0.8em;
+            color: #555;
+            margin-top: 8px;
+            padding: 0 5px;
+        }
+
+        /* Estilos específicos para tu lista de canciones */
+        ul.canciones-lista { /* Usé una clase para evitar afectar otras listas si las tienes */
+            list-style-type: 'Juan Gabriel '; /* Viñeta musical */
+            padding-left: 0;
+            margin: 20px auto;
+            max-width: 500px;
+            text-align: left;
+        }
+
+        ul.canciones-lista li {
+            margin-bottom: 10px;
+        }
+
+        ul.canciones-lista a {
+            color: #FFEB3B;
+            text-decoration: none;
+            font-weight: bold;
+            display: block; /* Hace que toda la línea sea clicable */
+            padding: 5px 0;
+        }
+
+        ul.canciones-lista a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            margin-top: 30px;
+            padding: 15px;
+            background-color: #b98351;
+            color: white;
+            border-radius: 0 0 15px 15px;
+        }
+
+        footer a { /* Estilo para los enlaces dentro del footer */
+            color: #FFEB3B;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="altar-container">
+        <h1>Juan Gabriel</h1>
+        
+        <p>Un eterno homenaje al Divo de Juárez el mejor cantante que ha tenido México. Su música sigue viva.</p>
+        
+        <h2>Juan Gabriel, icono de la música mexicana alrededor de todo el mundo</h2>
+        <div class="gallery">
+            <div class="gallery-item">
+                <img src="/altarIMG/juanJoven.jpeg" alt=" Juan Gabriel joven">
+                <p>El joven Alberto.</p>
+            </div>
+            <div class="gallery-item">
+                <img src="/altarIMG/cantandoJuan.jpeg" alt="Juan Gabriel cantando">
+                <p>En el escenario.</p>
+            </div>
+            <div class="gallery-item">
+                <img src="/altarIMG/mariachi.jpeg" alt="Juan Gabriel con mariachi">
+                <p>Con mariachi.</p>
+            </div>
+            <div class="gallery-item">
+                <img src="/altarIMG/sonriendo.jpeg" alt="Juan Gabriel sonriendo">
+                <p>Su eterna sonrisa.</p>
+            </div>
+        </div>
+
+        <h2>Canciones memorables</h2>
+        <ul class="canciones-lista"> 
+            <li><a href="https://www.youtube.com/watch?v=0O4CLgXvbjU" target="_blank"> Amor Eterno</a></li>
+            <li><a href="https://www.youtube.com/watch?v=NI4Z9BeHQ8I&list=RDNI4Z9BeHQ8I&start_radio=1" target="_blank"> La Frontera</a></li>
+            <li><a href="https://www.youtube.com/watch?v=5QBkXCEzYo8&list=RD5QBkXCEzYo8&start_radio=1" target="_blank"> El Noa Noa</a></li> </ul>
+        
+        <p>Siempre en nuestros corazones y te recordaremos</p>
+
+        <footer>
+            <p>Día de Muertos</p>
+            <p><a href="index.html" target="_blank">regresar al inicio</a></p>
+            <p><a href="https://www.youtube.com/watch?v=AuKR2fQbMBk" target="_blank">Profe pongame 10</a></p>
+        </footer>
+    </div>
+
+</body>
+</html>
